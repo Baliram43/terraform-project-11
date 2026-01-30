@@ -11,6 +11,6 @@ terraform{
 #terraform-secrets
 provider "vault"{
  address = "http://65.0.182.95:8200"
- 
+ token="hvs.yprUG1Pgb2qwZVTEhqnjcrYs"   #in realtime we have secret-path
 
 }
